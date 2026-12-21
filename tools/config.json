@@ -1,0 +1,33 @@
+{
+ "n": 3276,
+ "name": "Candle & Soap Making Batch Estimator",
+ "function": "estimates yield, losses and material per finished piece in a candle & soap making batch",
+ "palette": "#fde68a",
+ "layout": "dial",
+ "port": 32760,
+ "defaults": [
+  10.0,
+  1.0,
+  4.0,
+  11.5
+ ],
+ "result": [
+  9.0,
+  1.11,
+  12.78,
+  1.0
+ ],
+ "inputs": [
+  "Material in batch (kg)",
+  "Finished pieces per unit",
+  "Loss rate (%)",
+  "Price per unit of wax and oils"
+ ],
+ "outputs": [
+  "Finished pieces",
+  "Material per piece",
+  "Material cost per piece",
+  "Pieces lost to waste"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"44\" y=\"48\" width=\"32\" height=\"56\" rx=\"5\" fill=\"#fde68a\"/><path d=\"M60 12 #fde68a70 26 70 36 60 44 #fde68a50 36 50 26 60 12Z\" fill=\"#fff3c4\"/></svg>"
+}
